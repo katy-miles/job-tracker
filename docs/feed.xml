@@ -4,7 +4,15 @@
     <title>Job postings</title>
     <link>https://example.com/</link>
     <description>Aggregated entry-level and internship postings</description>
-    <lastBuildDate>Sun, 13 Dec 2026 02:34:08 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 02:20:22 +0000</lastBuildDate>
+    <item>
+      <title>PEO Sales, Account Executive - Gusto, Inc. (Anywhere in the World)</title>
+      <link>https://weworkremotely.com/remote-jobs/gusto-inc-peo-sales-account-executive?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-sales-and-marketing-jobs</link>
+      <guid isPermaLink="false">6caba357fc1797f4</guid>
+      <pubDate>Mon, 14 Dec 2026 02:20:22 +0000</pubDate>
+      <category>Marketing &amp; Sales</category>
+      <description>Marketing &amp; Sales | keyword: account executive | start: not stated | posted 2026-12-13</description>
+    </item>
     <item>
       <title>Entry Level Sales Associate - Work From Home - AO Globe Life (Canada Only)</title>
       <link>https://weworkremotely.com/remote-jobs/ao-globe-life-entry-level-sales-associate-work-from-home-1?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-sales-and-marketing-jobs</link>
@@ -1596,14 +1604,6 @@
       <pubDate>Sat, 05 Dec 2026 19:05:06 +0000</pubDate>
       <category>Marketing &amp; Sales</category>
       <description>Marketing &amp; Sales | keyword: business development representative | start: not stated | posted 2026-11-26</description>
-    </item>
-    <item>
-      <title>Sales Development Representative - Bitwarden (Anywhere in the World)</title>
-      <link>https://weworkremotely.com/remote-jobs/bitwarden-sales-development-representative?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-sales-and-marketing-jobs</link>
-      <guid isPermaLink="false">20114913fdd99687</guid>
-      <pubDate>Sat, 05 Dec 2026 19:05:06 +0000</pubDate>
-      <category>Marketing &amp; Sales</category>
-      <description>Marketing &amp; Sales | keyword: sales development representative | start: not stated | posted 2026-11-26</description>
     </item>
   </channel>
 </rss>
